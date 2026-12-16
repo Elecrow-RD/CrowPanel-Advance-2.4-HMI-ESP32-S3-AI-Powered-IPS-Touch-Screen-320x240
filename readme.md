@@ -18,8 +18,9 @@
 |      | Hardware | Software | Remark |
 | ---- | -------- | -------- | ------ |
 | 1    | V1.0     | V1.0     | old |
-| 1    | V1.1     | V1.1     | old |
-| 1    | V1.2     | V1.2     | latest |
+| 2    | V1.1     | V1.1     | old |
+| 3    | V1.2     | V1.2     | old |
+| 4    | V2.2     | V1.2     | latest |
 
 ### Version update points:
 
@@ -30,6 +31,8 @@ V1.1 upgraded, optimized the amplifier circuit, better sound quality, and use IO
 **Version 1.2** 
 
 Only the button component has been updated. All other hardware and I/O pins remain the same as in the previous version.
+
+**Versions 2.2** is an optimized update based on the original version; the pin assignments remain unchanged, and the lessons and code are carried over from the previous version.
 
 ### 3, product information
 
