@@ -11,7 +11,8 @@
 
 ### 1, Product picture
 
-![ESP32 Advance HMI 2.4inch display](https://www.elecrow.com/media/catalog/product/cache/9e67447b006ee4d9559353b91d12add5/e/s/esp32_advance_hmi_2.4inch_display_1.jpg)
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/c1688ad8-b40b-405c-8589-b98fb8988c86" />
+
 
 ### 2, Product version number
 
