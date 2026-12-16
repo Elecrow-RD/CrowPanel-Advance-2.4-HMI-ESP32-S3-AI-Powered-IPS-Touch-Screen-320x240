@@ -11,7 +11,8 @@
 
 ### 1, Product picture
 
-<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/c1688ad8-b40b-405c-8589-b98fb8988c86" />
+<img width="1000" height="1000" alt="image" src="https://github.com/user-attachments/assets/d33b1303-5cb4-412c-992a-a594a0b2cdca" />
+
 
 
 ### 2, Product version number
@@ -20,8 +21,7 @@
 | ---- | -------- | -------- | ------ |
 | 1    | V1.0     | V1.0     | old |
 | 2    | V1.1     | V1.1     | old |
-| 3    | V1.2     | V1.2     | old |
-| 4    | V2.2     | V1.2     | latest |
+| 3    | V1.2     | V1.2     | latest |
 
 ### Version update points:
 
@@ -33,7 +33,7 @@ V1.1 upgraded, optimized the amplifier circuit, better sound quality, and use IO
 
 Only the button component has been updated. All other hardware and I/O pins remain the same as in the previous version.
 
-**Versions 2.2** is an optimized update based on the original version; the pin assignments remain unchanged, and the lessons and code are carried over from the previous version.
+
 
 ### 3, product information
 
